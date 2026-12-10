@@ -24,3 +24,4 @@ function y() {
 	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd"
 	rm -f -- "$tmp"
 }
+export DOCKER_HOST=unix://$XDG_RUNTIME_DIR/docker.sock
