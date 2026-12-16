@@ -3,12 +3,12 @@
 set -e  # Exit on error
 
 sudo pacman -S --needed --noconfirm \
+    claude-code \
+    cmatrix \
+    lazydocker \
     speedtest-cli \
     uv \
-    claude-code \
-    zed \
-    cmatrix \
-    lazydocker
+    zed
 
 yay -S --needed --noconfirm \
     helium-browser-bin \
@@ -18,6 +18,6 @@ yay -S --needed --noconfirm \
 
 # Water Direct AUR packages
 yay -S --needed --noconfirm \
+    pycharm \
     render-cli-bin \
     slack-desktop-wayland \
-    pycharm
