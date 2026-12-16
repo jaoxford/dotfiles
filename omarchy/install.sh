@@ -5,6 +5,7 @@ set -e  # Exit on error
 sudo pacman -S --needed --noconfirm \
     claude-code \
     cmatrix \
+    ladybird-bin \
     lazydocker \
     speedtest-cli \
     uv \
